@@ -301,8 +301,8 @@ ACTION_IF (GAME_IS ~eet~) BEGIN
       default_ToB = 0
     STR_VAR
       dv = "T1Dar"
-      override_SoA = "T1DARS"
-      override_ToB = "T1DARS"
+      override_SoA = "T1DAR"
+      override_ToB = "T1DAR25"
       dialog_ToB = "BT1DAR25"
       cre_ToB = "t1dar"
       traFile = EVAL "%tra_location%/%LANGUAGE%/t1dar25.tra"

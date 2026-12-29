@@ -98,7 +98,7 @@ COMPILE ~darian/dialogue/t1darp.d~
 COMPILE ~darian/dialogue/t1dar25.d~
 COMPILE ~darian/dialogue/bt1dar25.d~
 COMPILE ~darian/dialogue/t1dar25j.d~
-COMPILE ~darian/dialogue/t1dar25p.j~
+COMPILE ~darian/dialogue/t1dar25p.d~
 
 // Compiling scripts...
 COMPILE ~darian/scripts/t1dar.baf~ EVALUATE_BUFFER 
